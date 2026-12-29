@@ -77,6 +77,15 @@ My completed training includes:
 
 [View TryHackMe Documentation](./TryHackMe/README.md)
 
+
+
+## Certifications & Achievements
+
+- **ZNexora Certified SOC Analyst Associate (ZC-SOCA)** — ZNexora Tech | December 2026
+  - [View Certificate & Documentation](Certifications/ZNexora-ZC-SOCA/)
+  - [Verify Credential](https://znexoratech.com/verify/ZNX-ZCSOC-2026-3DC5C3/)
+
+
 ## Current Learning Focus
 
 - Practical SIEM monitoring with Wazuh
